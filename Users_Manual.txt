@@ -1,0 +1,79 @@
+*Overview*
+
+  DocItMate automatically keeps your Confluence documentation up to date as your codebase evolves. Whenever a developer merges a change, the plugin analyses the conversation context and updates the relevant Confluence pages — so your team always has accurate, current documentation without any manual effort.
+
+*What DocItMate Does for You*
+Automatically detects when a code change is documentation-worthy.
+
+Updates the User Manual page with new or changed end-user-facing features.
+
+Updates the Technical Specification page with architecture, API, and implementation details.
+
+Leaves pages untouched when a change has no documentation impact — no noise, no spurious edits.
+
+*Confluence Pages Maintained*
+The plugin maintains two pages in your Confluence space:
+
+User Manual — describes features from an end-user perspective: what you can do, the value you receive, and how to use the interface.
+  
+
+Technical Specification — describes the system's architecture, components, APIs, data flows, and administration details for developers and operators.
+  
+
+*Features Available to Users*
+**Automatic Documentation Updates**
+After each qualifying code change, the plugin compares the conversation transcript against existing Confluence content and produces a revised page.
+
+Updated pages are visible to your entire team as soon as a run completes.
+
+**Manual Updates via Claude Code Chat**
+You can request a Confluence page update at any time during a Claude Code session simply by telling Claude what to change in plain language.
+
+Claude will invoke the plugin's update logic directly and apply the change to the live Confluence page immediately — without waiting for an automatic trigger.
+
+This works for both the User Manual and the Technical Specification.
+
+**Example requests:**
+
+“Update the User Manual to add a section on X.”
+
+“Remove section Y from the User Manual.”
+
+“Add a note to the Technical Specification about how Z works.”
+
+**Selective Updates**
+Only the pages actually affected by a change are edited.
+
+If a change has no user-facing impact, the User Manual is left as-is.
+
+If both pages need updating, both are updated in the same run.
+
+Grounded Documentation
+The plugin only documents features explicitly evidenced in the conversation transcript or existing page content.
+
+It will not infer or invent features based on what similar tools typically offer.
+
+*What Output You Receive*
+Updated Confluence pages visible to your entire team immediately after a run completes.
+
+A triage summary explaining why each page was or was not updated.
+
+A run.log file capturing the output of each plugin run.
+
+*Getting Started*
+DocItMate is available as a free, open-source GitHub repository named confluence-doc-plugin. Setup requires:
+
+An Atlassian Confluence Cloud URL and API token.
+
+An Anthropic Claude API key.
+
+Python 3.8 or higher.
+
+Full setup instructions, including how to obtain your Atlassian token and locate your Confluence space key and page IDs, are provided in the repository README.md.
+
+*Availability*
+Free and open source — no paid licence required.
+
+Distributed via the confluence-doc-plugin GitHub repository.
+
+Works on Windows, Mac, and Linux.
