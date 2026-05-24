@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Plugin runtime files
+.claude/doc_plugin.json
+cache/
+run.log
+
+# Credentials (never commit these)
+doc_plugin_config.json
+*_config.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
